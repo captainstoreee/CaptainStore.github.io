@@ -1,1 +1,1 @@
-# CaptainStore.github.io
+# CaptainStore.github.io/g2all
